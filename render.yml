@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: euroshops-tracker
+    runtime: node
+    buildCommand: npm install
+    startCommand: node bot.js
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: 8306103488:AAEFbJr5WF1OlxxozTDg8wlhKtgprTqmcWc
+      - key: CHAT_ID
+        value: 1214324234
